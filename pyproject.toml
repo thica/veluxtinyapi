@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veluxtinyapi"
+version = "1.0.0"
+description = "Tiny api to control Velux shutters using the Velux Active KIX 300"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Carsten Thielepape" }]
+dependencies = ["requests"]
+
+[project.scripts]
+veluxtinyapi = "veluxtinyapi.veluxtinyapi:main"
+
+[project.urls]
+Homepage = "https://github.com/thica/veluxtinyapi"
+
+[tool.setuptools]
+packages = ["veluxtinyapi"]
